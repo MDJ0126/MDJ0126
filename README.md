@@ -1,15 +1,13 @@
 # Hi, I'm Dongjun 👋
 
-**Unity Client Programmer with 8 years of game development.**
+**Game Developer**
 
-8년 차 Unity 클라이언트 프로그래머입니다.
-
-프로젝트 초기 개발부터 글로벌 출시와 라이브 서비스까지 참여했습니다.
-게임 플레이와 UI 시스템을 비롯해 씬 전환, 리소스 관리, 데이터 처리, 빌드 자동화 등을 개발해 왔습니다.
+게임 개발자 문동준입니다. 다수의 유니티 프로젝트를 초기 개발부터 글로벌 출시까지 했으며,
+현재는 보다 발전적인 개발을 위해 AI 하네스 학습 병행 및 AI를 활용한 게임 개발에 적극 사용 중입니다.
 
 ## 🛠 Tech
 
-`Unity` `C#` `Addressables` `UniTask` `uGUI` `NGUI` `TCP` `HTTP` `Jenkins`
+`Use to AI Agent` `Unity` `C#` `Jenkins`
 
 ## 🔗 Portfolio
 
