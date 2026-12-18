@@ -9,7 +9,3 @@
 ## 🛠 Tech
 
 `Use to AI Agent` `Unity` `C#` `Jenkins`
-
-## 🔗 Portfolio
-
-[moondongjun.pages.dev](https://moondongjun.pages.dev/?ref=github)
